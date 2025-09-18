@@ -1,0 +1,7 @@
+# Canonical domain and HTTPS
+http://paulosergiotelles.adv.br/*     https://paulosergiotelles.adv.br/:splat 301!
+http://www.paulosergiotelles.adv.br/* https://paulosergiotelles.adv.br/:splat 301!
+https://www.paulosergiotelles.adv.br/* https://paulosergiotelles.adv.br/:splat 301!
+
+# Pretty URLs for articles
+/artigos/:slug  /artigos/post.html?p=:slug  200
